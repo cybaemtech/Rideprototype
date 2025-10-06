@@ -1,9 +1,6 @@
 import { useState } from "react";
 import { Card } from "@/components/ui/card";
-import { Users } from "lucide-react";
-import economyImage from "@assets/generated_images/Economy_sedan_vehicle_8ebc6446.png";
-import premiumImage from "@assets/generated_images/Premium_SUV_vehicle_970c44c9.png";
-import luxuryImage from "@assets/generated_images/Luxury_executive_sedan_93ab93e8.png";
+import { Users, Car } from "lucide-react";
 
 interface RideType {
   id: string;
@@ -21,7 +18,7 @@ const rideTypes: RideType[] = [
     description: "Affordable rides for everyday travel",
     capacity: 4,
     price: "$8-12",
-    image: economyImage,
+    image: "",
   },
   {
     id: "premium",
@@ -29,7 +26,7 @@ const rideTypes: RideType[] = [
     description: "Comfortable SUVs for a better experience",
     capacity: 6,
     price: "$15-20",
-    image: premiumImage,
+    image: "",
   },
   {
     id: "luxury",
@@ -37,7 +34,7 @@ const rideTypes: RideType[] = [
     description: "Premium sedans for executive travel",
     capacity: 4,
     price: "$25-35",
-    image: luxuryImage,
+    image: "",
   },
 ];
 
@@ -59,7 +56,9 @@ export default function RideTypeSelector() {
           >
             <div className="space-y-3">
               <div className="h-20 flex items-center justify-center">
-                <img src={ride.image} alt={ride.name} className="h-full w-auto object-contain" />
+                <div className="w-16 h-16 bg-success/10 rounded-full flex items-center justify-center">
+                  <Car className="w-8 h-8 text-success" />
+                </div>
               </div>
               <div>
                 <div className="flex items-center justify-between mb-1">

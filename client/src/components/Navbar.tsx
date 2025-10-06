@@ -21,27 +21,31 @@ export default function Navbar() {
           </Link>
 
           <div className="hidden md:flex items-center gap-8">
-            <Link href="/" data-testid="link-nav-home">
-              <a className="text-sm font-medium hover-elevate px-3 py-2 rounded-md cursor-pointer">Home</a>
+            <Link href="/">
+              <button className="text-sm font-medium hover-elevate px-3 py-2 rounded-md cursor-pointer" data-testid="link-nav-home">Home</button>
             </Link>
-            <Link href="/book" data-testid="link-nav-book">
-              <a className="text-sm font-medium hover-elevate px-3 py-2 rounded-md cursor-pointer">Book Ride</a>
+            <Link href="/book">
+              <button className="text-sm font-medium hover-elevate px-3 py-2 rounded-md cursor-pointer" data-testid="link-nav-book">Book Ride</button>
             </Link>
-            <Link href="/drive" data-testid="link-nav-drive">
-              <a className="text-sm font-medium hover-elevate px-3 py-2 rounded-md cursor-pointer">Drive</a>
+            <Link href="/drive">
+              <button className="text-sm font-medium hover-elevate px-3 py-2 rounded-md cursor-pointer" data-testid="link-nav-drive">Drive</button>
             </Link>
-            <Link href="/support" data-testid="link-nav-support">
-              <a className="text-sm font-medium hover-elevate px-3 py-2 rounded-md cursor-pointer">Support</a>
+            <Link href="/support">
+              <button className="text-sm font-medium hover-elevate px-3 py-2 rounded-md cursor-pointer" data-testid="link-nav-support">Support</button>
             </Link>
           </div>
 
           <div className="hidden md:flex items-center gap-3">
-            <Button variant="ghost" data-testid="button-login">
-              Sign In
-            </Button>
-            <Button className="bg-success hover:bg-success text-white" data-testid="button-signup">
-              Get Started
-            </Button>
+            <Link href="/rider-auth">
+              <Button variant="ghost" data-testid="button-login">
+                Sign In
+              </Button>
+            </Link>
+            <Link href="/rider-auth">
+              <Button className="bg-success hover:bg-success text-white" data-testid="button-signup">
+                Get Started
+              </Button>
+            </Link>
           </div>
 
           <button
@@ -64,32 +68,36 @@ export default function Navbar() {
           >
             <div className="px-4 py-4 space-y-3">
               <Link href="/">
-                <a className="block px-3 py-2 rounded-md text-sm font-medium hover-elevate" data-testid="link-mobile-home">
+                <button className="block w-full text-left px-3 py-2 rounded-md text-sm font-medium hover-elevate" data-testid="link-mobile-home">
                   Home
-                </a>
+                </button>
               </Link>
               <Link href="/book">
-                <a className="block px-3 py-2 rounded-md text-sm font-medium hover-elevate" data-testid="link-mobile-book">
+                <button className="block w-full text-left px-3 py-2 rounded-md text-sm font-medium hover-elevate" data-testid="link-mobile-book">
                   Book Ride
-                </a>
+                </button>
               </Link>
               <Link href="/drive">
-                <a className="block px-3 py-2 rounded-md text-sm font-medium hover-elevate" data-testid="link-mobile-drive">
+                <button className="block w-full text-left px-3 py-2 rounded-md text-sm font-medium hover-elevate" data-testid="link-mobile-drive">
                   Drive
-                </a>
+                </button>
               </Link>
               <Link href="/support">
-                <a className="block px-3 py-2 rounded-md text-sm font-medium hover-elevate" data-testid="link-mobile-support">
+                <button className="block w-full text-left px-3 py-2 rounded-md text-sm font-medium hover-elevate" data-testid="link-mobile-support">
                   Support
-                </a>
+                </button>
               </Link>
               <div className="pt-3 space-y-2">
-                <Button variant="ghost" className="w-full" data-testid="button-mobile-login">
-                  Sign In
-                </Button>
-                <Button className="w-full bg-success hover:bg-success text-white" data-testid="button-mobile-signup">
-                  Get Started
-                </Button>
+                <Link href="/rider-auth">
+                  <Button variant="ghost" className="w-full" data-testid="button-mobile-login">
+                    Sign In
+                  </Button>
+                </Link>
+                <Link href="/rider-auth">
+                  <Button className="w-full bg-success hover:bg-success text-white" data-testid="button-mobile-signup">
+                    Get Started
+                  </Button>
+                </Link>
               </div>
             </div>
           </motion.div>
